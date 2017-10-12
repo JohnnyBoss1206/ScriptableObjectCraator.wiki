@@ -1,1 +1,1 @@
-![](‪D:\画像\ScriptableObjectCreator.jpg)Welcome to the ScriptableObjectCraator wiki!
+![](https://github.com/JohnnyBoss1206/ScriptableObjectCraator/blob/master/Image/ScriptableObjectCreator.jpg)
